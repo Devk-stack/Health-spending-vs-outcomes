@@ -1,5 +1,9 @@
 # Is the US getting value for its health spending?
 
+> **[Open the live dashboard](https://devk-stack.github.io/Health-spending-vs-outcomes/dashboard.html)** · [Excel models](excel/) · [Charts](charts/)
+
+![Key chart](charts/01_spending_trend.png)
+
 
 ## The answer
 **No. The US spent 2.1x the peer average per person in 2019 ($10,856 vs $5,152) yet had 3.6 fewer years of life expectancy.** Peers reached the US 2019 level around 2000.
@@ -19,9 +23,6 @@
 > **Data note:** Six wealthy countries only. Life expectancy depends on many things beyond health spending (diet, income inequality, violence, drug deaths), so the gap is not attributable to the health system alone. 2020 includes COVID-19.
 
 
-> **[Open the live dashboard](https://devk-stack.github.io/Health-spending-vs-outcomes/dashboard.html)** · [Excel models](excel/) · [Charts](charts/)
-
-![Key chart](charts/01_spending_trend.png)
 ## How we got there
 1. Load 274 country-years and compute peer averages with SQL window functions (`queries.sql`).
 2. Measure the US spend ratio and life-expectancy gap by year; find when the gap opened.
