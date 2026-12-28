@@ -14,7 +14,7 @@ We want to answer "what would life expectancy be if the US performed like its pe
 - The US spends **more than any peer**, so the model is **extrapolating** beyond the data it saw. Treat the number as indicative, not exact.
 - Life expectancy depends on much more than health spending, so this is a benchmark, not proof that the health system alone is to blame.
 
-## Interview Q&A
+## Questions and limits
 **Why not a more complex model?** With six countries and 50 years, a simple, explainable model is more honest. A complex one would overfit.
 **What is overfitting?** Learning the quirks of the training data so well that predictions on new data get worse.
 **Why use RMSE?** It is the typical size of the prediction error in the same units as the data, years of life.
